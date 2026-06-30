@@ -1,0 +1,46 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.idea
+.todo
+*.log
+*.backup
+tf_env/
+*.png
+*.gif
+*.mp4
+*.mkv
+
+.tmp/
+temp/
+.venv/
+venv/
+env/
+workflow/
+.vscode/
+switch_states.json
+install.bat
+/.claude
+*.bat
+
+# --- Downloaded ML models / face engines (large; fetch at runtime) ---
+models/*
+!models/instructions.txt
+!models/.gitkeep
+
+# ONNX / PyTorch weights (inswapper, GFPGAN, GPEN, CoreML variants, etc.)
+*.onnx
+*.onnx.data
+*.pth
+*.pt
+*.bin
+*.safetensors
+
+# InsightFace buffalo_l cache if copied into the repo
+.insightface/
+
+# Enhancer / swap runtime directories
+gfpgan/
+faceswap/
